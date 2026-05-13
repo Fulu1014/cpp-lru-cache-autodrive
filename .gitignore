@@ -1,0 +1,105 @@
+# ==================== C++ 编译产物 ====================
+# 目标文件
+*.o
+*.obj
+*.ko
+*.elf
+# 可执行文件
+*.out
+*.exe
+*.app
+lru_test
+lru_example
+test
+# 静态库/动态库
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+# 预编译头
+*.gch
+*.pch
+# 调试文件
+*.d
+*.sym
+*.map
+core.*
+vgcore.*
+# CMake 生成文件
+CMakeLists.txt.user
+CMakeCache.txt
+CMakeFiles
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps
+build/
+bin/
+lib/
+# Makefile 生成的中间文件
+*.d
+*.o
+*.out
+
+# ==================== 测试与临时文件 ====================
+*.log
+test_*.cpp
+example_*.cpp
+*.tmp
+*.bak
+*~
+TODO.md
+notes.txt
+test/
+debug/
+release/
+
+# ==================== IDE 配置文件 ====================
+# VSCode
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+# CLion
+.idea/
+*.iml
+*.iws
+*.ipr
+cmake-build-*/
+# Vim
+*.swp
+*.swo
+*~
+# Eclipse
+.cproject
+.project
+.settings/
+# Qt
+*.pro.user
+*.pro.user.*
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+Makefile.Debug
+Makefile.Release
+
+# ==================== 操作系统临时文件 ====================
+# Linux
+*~
+.DS_Store
+# Windows
+Thumbs.db
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.res
+*.rc
+
+# ==================== 其他 ====================
+*.tar.gz
+*.zip
+*.rar
+*.7z
